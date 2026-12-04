@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid 529819 (2010 pm58) aaj earth ke paas se guzrega — 179-400m",
     "nasa artemis update: sls stacking, sortie suit, dual 2028 paths",
     "nasa updates lander plans for moon landings, finally solves long-festering orion issue",
     "asteroid (1998 wl4) aaj earth ke paas se guzrega — 336-752m",
@@ -149,10 +148,10 @@
     "curiosity blog, sols 5084–5090: a thanksgiving plan overflowing with great science",
     "european crew launch capability could require second ariane 6 launch pad",
     "cimarron selects adacore’s spark pro for aurora resilient space middleware",
-    "artemis iii crew inspects orion"
+    "artemis iii crew inspects orion",
+    "ship 43 set for static fire as booster 24 preps for ksc"
   ],
   "images": [
-    "https://images-assets.nasa.gov/image/art002e012632/art002e012632~large.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/22/png/epic_1b_20261022000830.png",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-24-03-48-44-239.jpg",
@@ -301,7 +300,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___m",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+    "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg"
   ],
-  "updated": "2026-12-04T18:19:39.345116"
+  "updated": "2026-12-04T21:18:45.924752"
 }
