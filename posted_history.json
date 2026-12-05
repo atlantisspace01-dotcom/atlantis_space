@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa updates lander plans for moon landings, finally solves long-festering orion issue",
     "asteroid (1998 wl4) aaj earth ke paas se guzrega — 336-752m",
     "orbital insertion: bepicolombo mercury orbit insertion",
     "hunting red leaves with satellites",
@@ -149,10 +148,10 @@
     "cimarron selects adacore’s spark pro for aurora resilient space middleware",
     "artemis iii crew inspects orion",
     "ship 43 set for static fire as booster 24 preps for ksc",
-    "esa to redirect €260m from existing programmes to fund new exploration projects"
+    "esa to redirect €260m from existing programmes to fund new exploration projects",
+    "sols 5091-5096: the little camera that could"
   ],
   "images": [
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/10/22/png/epic_1b_20261022000830.png",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-24-03-48-44-239.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/centaur.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/23/png/epic_1b_20261023002712.png",
@@ -301,7 +300,8 @@
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
     "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
-    "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-N"
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-N",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___m"
   ],
-  "updated": "2026-12-05T11:23:48.478231"
+  "updated": "2026-12-05T14:58:20.317625"
 }
