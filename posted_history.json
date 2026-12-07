@@ -1,6 +1,5 @@
 {
   "titles": [
-    "orbital insertion: bepicolombo mercury orbit insertion",
     "hunting red leaves with satellites",
     "astranis upgrades falcon 9 launch contract to dedicated mission for entire block 4 production run of satellites",
     "a new era for space launch? the coming falcon 9 retirement",
@@ -149,10 +148,10 @@
     "ship 43 set for static fire as booster 24 preps for ksc",
     "esa to redirect €260m from existing programmes to fund new exploration projects",
     "sols 5091-5096: the little camera that could",
-    "a greener anatahan"
+    "a greener anatahan",
+    "first images from nasa’s roman telescope capture unprecedented detail of the cosmos"
   ],
   "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/centaur.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/23/png/epic_1b_20261023002712.png",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/bepicolombo_at__image_20240306080108.jpeg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/red-leaf-hunting-/fallfoliagephenolo",
@@ -301,7 +300,8 @@
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-N",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___m",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg",
+    "https://live.staticflickr.com/65535/55695938833_95ebad448c_k.jpg"
   ],
-  "updated": "2026-12-07T12:28:27.266742"
+  "updated": "2026-12-07T23:13:08.713898"
 }
