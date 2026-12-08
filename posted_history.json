@@ -1,6 +1,5 @@
 {
   "titles": [
-    "astranis upgrades falcon 9 launch contract to dedicated mission for entire block 4 production run of satellites",
     "a new era for space launch? the coming falcon 9 retirement",
     "nasa’s x-59 aircraft and test pilot",
     "asteroid (2002 ta69) aaj earth ke paas se guzrega — 521-1164m",
@@ -149,10 +148,10 @@
     "sols 5091-5096: the little camera that could",
     "a greener anatahan",
     "first images from nasa’s roman telescope capture unprecedented detail of the cosmos",
-    "nasa’s mars rovers close out year of records, new science"
+    "nasa’s mars rovers close out year of records, new science",
+    "nasa epic camera ne space se earth ki tasveer li"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/bepicolombo_at__image_20240306080108.jpeg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/red-leaf-hunting-/fallfoliagephenolo",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/astranis-square.png?fit=1024%2C1014&ssl=1",
     "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/10/image-8.png",
@@ -301,7 +300,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___m",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg",
     "https://live.staticflickr.com/65535/55695938833_95ebad448c_k.jpg",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/png/epic_1b_20261205004554.png"
   ],
-  "updated": "2026-12-08T17:30:34.169154"
+  "updated": "2026-12-08T21:33:27.744077"
 }
