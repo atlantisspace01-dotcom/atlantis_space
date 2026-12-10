@@ -1,6 +1,5 @@
 {
   "titles": [
-    "esa’s invictus hypersonic programme clears first major review",
     "nasa’s neo surveyor sunshade",
     "ukrainian startup, gomspace test satellite for future communications network",
     "asteroid (2003 rl10) aaj earth ke paas se guzrega — 323-721m",
@@ -149,10 +148,10 @@
     "texas a&m university opens space institute near nasa johnson",
     "upcoming launch: long march 4b | yaogan 56-22 to 27",
     "nasa science activation program supports young scientists from kindergarten through life",
-    "nasa upgrades weather models for weeks, months ahead"
+    "nasa upgrades weather models for weeks, months ahead",
+    "nasa’s space station research advances future moon, mars infrastructure"
   ],
   "images": [
-    "https://europeanspaceflight.com/wp-content/uploads/2026/10/ESAs-INVICTUS-Hypersonic-Programme-Clears-First-Design-Review",
     "https://www.nasa.gov/wp-content/uploads/2026/10/1-pia26715-bae-sunshade-inspection-1.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/Screenshot-2026-10-27-at-3.41.11-PM.png?fit=1024%2C588&ssl=1",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/25/png/epic_1b_20261025010436.png",
@@ -301,7 +300,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg",
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/png/epic_1b_20261207005516.png"
+    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/png/epic_1b_20261207005516.png",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg"
   ],
-  "updated": "2026-12-10T06:11:09.135490"
+  "updated": "2026-12-10T21:42:12.815799"
 }
