@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2003 rl10) aaj earth ke paas se guzrega — 323-721m",
     "webb sees turbulent star nursery",
     "flexell space and satoro agree to collaborate on in-orbit demonstration of next",
     "the last, best hope for space tourism just rolled onto a runway in arizona",
@@ -149,10 +148,10 @@
     "nasa upgrades weather models for weeks, months ahead",
     "nasa’s space station research advances future moon, mars infrastructure",
     "replica spacesuit at embassy of italy",
-    "docking: boeing starliner-1 docking"
+    "docking: boeing starliner-1 docking",
+    "amazon secures at least 70 launches on relativity’s unflown terran r rocket"
   ],
   "images": [
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/10/25/png/epic_1b_20261025010436.png",
     "https://www.nasa.gov/wp-content/uploads/2026/10/55604475252-31d25bf2e0-o.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/LOGO_FLEXELLBlack.png?fit=1024%2C1024&ssl=1",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/26/png/epic_1b_20261026005516.png",
@@ -301,7 +300,8 @@
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/png/epic_1b_20261207005516.png",
     "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/boeing2520starliner2520docking_image_20191210170411.j"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/boeing2520starliner2520docking_image_20191210170411.j",
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png"
   ],
-  "updated": "2026-12-11T02:51:53.211500"
+  "updated": "2026-12-11T02:53:03.876463"
 }
