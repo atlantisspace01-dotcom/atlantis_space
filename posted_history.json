@@ -1,6 +1,5 @@
 {
   "titles": [
-    "as it happened: spacewalkers install new solar array",
     "upcoming launch: falcon 9 block 5 | starlink group 15-18",
     "november’s night sky notes: light",
     "flyby: solar orbiter venus flyby",
@@ -149,10 +148,10 @@
     "esa confirms first themis flight test will not take place in 2026",
     "watch live: first starship booster bound for a florida launch rolls off at kennedy",
     "what’s happening in space policy december 13-19, 2026",
-    "kazakhstan joins artemis accords as nasa reaches record signing year"
+    "kazakhstan joins artemis accords as nasa reaches record signing year",
+    "upcoming launch: electron | insight in shining armor (blacksky gen-3 6)"
   ],
   "images": [
-    "https://spaceflightnow.com/wp-content/uploads/2026/10/20261029_US_EVA_100-2.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "https://science.nasa.gov/wp-content/uploads/2024/04/grand-tour.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/solar_orbiter_v_image_20210930071353.png",
@@ -301,7 +300,8 @@
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
     "https://spacepolicyonline.com/wp-content/uploads/2025/11/Mike-Johnson-official-photo-200x300.jpg",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
   ],
-  "updated": "2026-12-14T01:19:11.206250"
+  "updated": "2026-12-14T18:17:18.157440"
 }
