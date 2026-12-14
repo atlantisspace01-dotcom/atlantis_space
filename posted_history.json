@@ -1,6 +1,5 @@
 {
   "titles": [
-    "upcoming launch: falcon 9 block 5 | starlink group 15-18",
     "november’s night sky notes: light",
     "flyby: solar orbiter venus flyby",
     "turkey aims for first moon-orbiting mission in 2027",
@@ -149,10 +148,10 @@
     "watch live: first starship booster bound for a florida launch rolls off at kennedy",
     "what’s happening in space policy december 13-19, 2026",
     "kazakhstan joins artemis accords as nasa reaches record signing year",
-    "upcoming launch: electron | insight in shining armor (blacksky gen-3 6)"
+    "upcoming launch: electron | insight in shining armor (blacksky gen-3 6)",
+    "launch preview: missions for satnet, starlink, and amazon leo scheduled during busy launch week"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
     "https://science.nasa.gov/wp-content/uploads/2024/04/grand-tour.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/solar_orbiter_v_image_20210930071353.png",
     "https://spaceflightnow.com/wp-content/uploads/2026/10/20261007_TLM-1_1-1.jpeg",
@@ -301,7 +300,8 @@
     "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
     "https://spacepolicyonline.com/wp-content/uploads/2025/11/Mike-Johnson-official-photo-200x300.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
+    "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg"
   ],
-  "updated": "2026-12-14T18:17:18.157440"
+  "updated": "2026-12-14T23:59:21.470604"
 }
