@@ -1,6 +1,5 @@
 {
   "titles": [
-    "turkey aims for first moon-orbiting mission in 2027",
     "asteroid (2018 bb5) aaj earth ke paas se guzrega — 35-78m",
     "asteroid (2007 rv9) aaj earth ke paas se guzrega — 227-508m",
     "esi supplying solar array components to missile defense programs",
@@ -149,10 +148,10 @@
     "upcoming launch: electron | insight in shining armor (blacksky gen-3 6)",
     "launch preview: missions for satnet, starlink, and amazon leo scheduled during busy launch week",
     "inaugural flight of callisto reusable rocket demonstrator slips to 2028",
-    "many shades of lake magadi"
+    "many shades of lake magadi",
+    "flyby: solar orbiter venus flyby"
   ],
   "images": [
-    "https://spaceflightnow.com/wp-content/uploads/2026/10/20261007_TLM-1_1-1.jpeg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/28/png/epic_1b_20261028001752.png",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/29/png/epic_1b_20261029000830.png",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/ESI-Motion-Square-Logo-Blue-PNG.png?fit=969%2C1024&ssl=1",
@@ -301,7 +300,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Sli",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagad"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagad",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/solar_orbiter_v_image_20210930071353.png"
   ],
-  "updated": "2026-12-15T10:28:03.888004"
+  "updated": "2026-12-15T12:31:40.742137"
 }
