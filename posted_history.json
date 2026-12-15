@@ -1,6 +1,5 @@
 {
   "titles": [
-    "november’s night sky notes: light",
     "flyby: solar orbiter venus flyby",
     "turkey aims for first moon-orbiting mission in 2027",
     "asteroid (2018 bb5) aaj earth ke paas se guzrega — 35-78m",
@@ -149,10 +148,10 @@
     "what’s happening in space policy december 13-19, 2026",
     "kazakhstan joins artemis accords as nasa reaches record signing year",
     "upcoming launch: electron | insight in shining armor (blacksky gen-3 6)",
-    "launch preview: missions for satnet, starlink, and amazon leo scheduled during busy launch week"
+    "launch preview: missions for satnet, starlink, and amazon leo scheduled during busy launch week",
+    "inaugural flight of callisto reusable rocket demonstrator slips to 2028"
   ],
   "images": [
-    "https://science.nasa.gov/wp-content/uploads/2024/04/grand-tour.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/solar_orbiter_v_image_20210930071353.png",
     "https://spaceflightnow.com/wp-content/uploads/2026/10/20261007_TLM-1_1-1.jpeg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/28/png/epic_1b_20261028001752.png",
@@ -301,7 +300,8 @@
     "https://spacepolicyonline.com/wp-content/uploads/2025/11/Mike-Johnson-official-photo-200x300.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg",
-    "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg"
+    "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg",
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Sli"
   ],
-  "updated": "2026-12-14T23:59:21.470604"
+  "updated": "2026-12-15T06:59:05.503454"
 }
