@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2007 rv9) aaj earth ke paas se guzrega — 227-508m",
     "esi supplying solar array components to missile defense programs",
     "asteroid 307493 (2002 xp90) aaj earth ke paas se guzrega — 514-1148m",
     "canadian mda space secures €64 million iris2 antenna agreement",
@@ -149,10 +148,10 @@
     "inaugural flight of callisto reusable rocket demonstrator slips to 2028",
     "many shades of lake magadi",
     "flyby: solar orbiter venus flyby",
-    "spacecraft relocation: crew-13 crew dragon relocation"
+    "spacecraft relocation: crew-13 crew dragon relocation",
+    "nasa sets coverage for crew-13 dragon space station relocation"
   ],
   "images": [
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/10/29/png/epic_1b_20261029000830.png",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/ESI-Motion-Square-Logo-Blue-PNG.png?fit=969%2C1024&ssl=1",
     "https://europeanspaceflight.com/wp-content/uploads/2026/11/Canadian-MDA-Space-Secures-64-Million-Euros-IRIS2-Antenna-Agr",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/SpaceNews_AD-1-1.png?fit=1024%2C794&ssl=1",
@@ -301,7 +300,8 @@
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Sli",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagad",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/solar_orbiter_v_image_20210930071353.png",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_dm-2_cre_image_20200504065311.jpeg"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_dm-2_cre_image_20200504065311.jpeg",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg"
   ],
-  "updated": "2026-12-15T22:28:30.341402"
+  "updated": "2026-12-15T22:29:38.523525"
 }
