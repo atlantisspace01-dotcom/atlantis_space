@@ -1,6 +1,5 @@
 {
   "titles": [
-    "china plans “two launches, lunar orbit rendezvous” to land taikonauts on moon",
     "avoiding an uncontrolled reentry; boost hubble and keep the science",
     "this space company is betting its future on a propellant available everywhere",
     "astronaut and earth",
@@ -149,10 +148,10 @@
     "everyone's pivoting to military space—except this deep space startup",
     "contractor to civil servant: nasa welcomes micah jones",
     "mvpcu: the game-changing centralized power conditioning unit",
-    "eic: bioscape – tracking biodiversity using nasa satellites"
+    "eic: bioscape – tracking biodiversity using nasa satellites",
+    "osiris"
   ],
   "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Argonaut-Transit-to-Moon-16x9-1.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0253663orig.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/11/Swiss-Startup-Plans-Lunar-Lander-Powered-by-Rotating-Detonati",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/11/01/png/epic_1b_20261101010436.png",
@@ -301,7 +300,8 @@
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2.jpeg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.j"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.j",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
   ],
-  "updated": "2026-12-16T21:30:37.882598"
+  "updated": "2026-12-16T21:31:47.852726"
 }
