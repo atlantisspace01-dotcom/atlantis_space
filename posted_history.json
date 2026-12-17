@@ -1,6 +1,5 @@
 {
   "titles": [
-    "swiss startup plans lunar lander powered by rotating detonation engine",
     "asteroid (2013 fy13) aaj earth ke paas se guzrega — 205-459m",
     "pld space completes miura 5 flight termination system test",
     "press event: nasa moon base: november 2026 update (nov. 7, 2026)",
@@ -149,10 +148,10 @@
     "osiris",
     "nasa’s roman space telescope unveils its first images next week – and you can claim a pixel!",
     "terra’s parting shot",
-    "northern coalsack nebula"
+    "northern coalsack nebula",
+    "arianegroup abruptly replaces maiaspace ceo with head of arianespace"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2023/03/bennu-osiris-rex-1041.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/11/PLD-Space-Completes-MIURA-5-Flight-Termination-System-Test.we",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/artemis_moon_mi_image_20240106103748.png",
     "https://images-assets.nasa.gov/image/AFRC2026-0152-30/AFRC2026-0152-30~large.jpg",
@@ -301,7 +300,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafi",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Abruptly-Replaces-MaiaSpace-CEO-with-Head-of-Aria"
   ],
-  "updated": "2026-12-17T18:11:36.715173"
+  "updated": "2026-12-17T20:25:04.820655"
 }
