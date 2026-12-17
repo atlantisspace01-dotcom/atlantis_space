@@ -1,6 +1,5 @@
 {
   "titles": [
-    "astronaut and earth",
     "swiss startup plans lunar lander powered by rotating detonation engine",
     "asteroid (2013 fy13) aaj earth ke paas se guzrega — 205-459m",
     "pld space completes miura 5 flight termination system test",
@@ -149,10 +148,10 @@
     "eic: bioscape – tracking biodiversity using nasa satellites",
     "osiris",
     "nasa’s roman space telescope unveils its first images next week – and you can claim a pixel!",
-    "terra’s parting shot"
+    "terra’s parting shot",
+    "northern coalsack nebula"
   ],
   "images": [
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/11/01/png/epic_1b_20261101010436.png",
     "https://www.nasa.gov/wp-content/uploads/2023/03/bennu-osiris-rex-1041.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/11/PLD-Space-Completes-MIURA-5-Flight-Termination-System-Test.we",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/artemis_moon_mi_image_20240106103748.png",
@@ -301,7 +300,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.j",
     "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafi"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafi",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
   ],
-  "updated": "2026-12-17T12:09:13.503798"
+  "updated": "2026-12-17T18:11:36.715173"
 }
