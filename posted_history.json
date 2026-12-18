@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa navigation experiment shows promise for planetary landings",
     "nasa space grant students fuel agency’s inspiration tour",
     "nasa’s neil gehrels swift observatory reenters over western indonesia",
     "elon musk moved spacex to red texas. now it's blue. what happens next?",
@@ -149,10 +148,10 @@
     "arianegroup abruptly replaces maiaspace ceo with head of arianespace",
     "upcoming launch: falcon 9 block 5 | amazon leo (lf-04)",
     "nasa’s dragonfly gears up to probe titan, element by element",
-    "eic: earth science technology office"
+    "eic: earth science technology office",
+    "nasa takes quantum communications to skies"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/11/2097409090238472611.png",
     "https://spaceflightnow.com/wp-content/uploads/2026/11/trajectory-swift@2x-300x220.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/11/elon-how-do-you-do-fellow-democrats.jpg",
     "https://spacedaily.com/wp-content/uploads/2026/10/Artists-impression-of-the-core-of-Markarian-501-scaled.png",
@@ -301,7 +300,8 @@
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Abruptly-Replaces-MaiaSpace-CEO-with-Head-of-Aria",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_pre"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_pre",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg"
   ],
-  "updated": "2026-12-18T17:59:46.034203"
+  "updated": "2026-12-18T20:25:37.437887"
 }
