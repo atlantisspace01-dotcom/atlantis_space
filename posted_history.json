@@ -1,6 +1,5 @@
 {
   "titles": [
-    "midwestern city lights",
     "nasa astronauts to answer questions from florida students",
     "cork takes the heat so draco’s data can survive",
     "asteroid (2005 ew169) aaj earth ke paas se guzrega — 311-695m",
@@ -149,10 +148,10 @@
     "senate clears nasa authorization, now to the president",
     "upcoming launch: starship | starlink group 31-3 (starship flight 16)",
     "esa to launch european crew capsule call as early as february 2027",
-    "nasa odyssey’s final images of mars show cratered landscape"
+    "nasa odyssey’s final images of mars show cratered landscape",
+    "nasa learned how to fly spacecraft for decades on single tank of fuel"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/11/freedom-crossing-downlink-nov-5.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/2019-99-Amorim-Logos-UN-Vertical-Cork-Solutions-Green-scaled.",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/11/03/png/epic_1b_20261103003634.png",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/IMG_9798.jpeg",
@@ -301,7 +300,8 @@
     "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png"
   ],
-  "updated": "2026-12-21T19:22:56.726728"
+  "updated": "2026-12-21T21:34:10.526730"
 }
