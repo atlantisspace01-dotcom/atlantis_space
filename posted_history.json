@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2005 ew169) aaj earth ke paas se guzrega — 311-695m",
     "iss astronauts install final irosa solar panel to augment aging iss power systems",
     "blue origin announces rocket upgrades aimed at lower costs, more performance",
     "asteroid (2001 kf54) aaj earth ke paas se guzrega — 290-649m",
@@ -149,10 +148,10 @@
     "nasa odyssey’s final images of mars show cratered landscape",
     "nasa learned how to fly spacecraft for decades on single tank of fuel",
     "uk government confirms it has no plans to join eu’s iris2 programme",
-    "international space station down to one coolant loop after failure"
+    "international space station down to one coolant loop after failure",
+    "italian startup space industries maps growth plans for new factory"
   ],
   "images": [
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/IMG_9798.jpeg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/11/News_BlueOrigin-Northstar-Engine.webp",
     "https://www.nasa.gov/wp-content/uploads/2026/11/hubble-m30-potm2610a.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-06-20-58-09-237.jpg",
@@ -301,7 +300,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Confirms-It-Has-No-Plans-to-Join-EUs-IRIS2-Prog",
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k.jpg"
+    "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k.jpg",
+    "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&ssl=1"
   ],
-  "updated": "2026-12-22T13:15:28.948809"
+  "updated": "2026-12-22T19:47:11.887212"
 }
