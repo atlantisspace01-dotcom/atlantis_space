@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2012 pp28) aaj earth ke paas se guzrega — 372-832m",
     "asteroid (2016 lc11) aaj earth ke paas se guzrega — 330-738m",
     "nasa announces $1 million to students for moon base challenge",
     "asteroid (2018 vh2) aaj earth ke paas se guzrega — 202-451m",
@@ -149,10 +148,10 @@
     "eva: us eva-102",
     "pld space completes key miura 5 engine and integrated stage tests",
     "double catch: historic milestone for spacex’s revolutionary starship launcher",
-    "nasa’s curiosity mars rover becomes longest"
+    "nasa’s curiosity mars rover becomes longest",
+    "starship achieves primary goal with first fully recovered flight"
   ],
   "images": [
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/11/06/png/epic_1b_20261106002712.png",
     "https://europeanspaceflight.com/wp-content/uploads/2026/11/UK-Government-Investment-Secures-More-Than-25-Percent-Stake-i",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/at2016blu.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/11/cpc-logistics-actionshot-1.png",
@@ -301,7 +300,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/us2520eva-52_image_20190318200748.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/PLD-Space-Completes-Key-MIURA-5-Engine-and-Integrated-Stage-T",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg",
+    "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/image-8.png"
   ],
-  "updated": "2026-12-23T16:51:28.198126"
+  "updated": "2026-12-23T19:26:10.352736"
 }
