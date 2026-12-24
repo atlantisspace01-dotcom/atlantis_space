@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa’s chandra finds source of star’s mysterious outbursts",
     "la nasa destina un millón de dólares al reto estudiantil base lunar",
     "rubies on mars?",
     "newest sample, oldest rock?",
@@ -149,10 +148,10 @@
     "starship’s triumph in texas this week is a victory for nasa, too",
     "french space minister surprised by abrupt removal of maiaspace ceo",
     "nasa’s hubble telescope spots host star stripping planet’s atmosphere",
-    "apod: 2026 december 24 – a christmas tree star cluster in x"
+    "apod: 2026 december 24 – a christmas tree star cluster in x",
+    "nasa outlines moon base to mars plans in documentation; identifies technology gaps for lunar exploration"
   ],
   "images": [
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/11/07/png/epic_1b_20261107004554.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/autumn-mornings-bring-valley-fog/usv",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/seagate-space-kratos-logo-square.png?fit=976%2C978&ssl=1",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ciencia/2023/06/s/stsci-j-p2223a_0.jpeg",
@@ -301,7 +300,8 @@
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/French-Space-Minister-Surprised-by-Abrupt-Removal-of-MaiaSpac",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCG",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
+    "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/072A8A90-8A98-4A41-BF80-EA93C8FFB30C.jpeg"
   ],
-  "updated": "2026-12-24T19:21:44.912604"
+  "updated": "2026-12-24T21:09:39.145930"
 }
