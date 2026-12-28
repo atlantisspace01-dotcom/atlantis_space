@@ -1,6 +1,5 @@
 {
   "titles": [
-    "autumn mornings bring valley fog",
     "kratos and seagate space partner to advance mobile offshore launch capabilities for national security missions",
     "nasa scientists show how gravitational waves can reveal new worlds",
     "dlr to purchase 80 red kite sounding rocket motors",
@@ -149,10 +148,10 @@
     "rollout: artemis iii sls wet dress rehearsal rollout",
     "q&a: the man behind spain’s proposed €220 million alcaraz space lab",
     "apod: 2026 december 28 – moon corona, halo, and arcs over manitoba",
-    "from acquisition to applications: how the csda program evaluates commercial satellite data"
+    "from acquisition to applications: how the csda program evaluates commercial satellite data",
+    "nasa, artemis accords partners build momentum for lunar exploration"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/11/voyager-1-advisory-image-2-nov-10.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/water-surges-into-navajo-reservoir/n",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-11-03-33-24-435.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/horizon-microtechnologies.png?fit=1021%2C1024&ssl=1",
@@ -301,7 +300,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/artemis-1_sls_r_image_20220522090551.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Q-and-A-The-Man-Behind-Spains-Proposed-220-Million-Euro-Alcar",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Survey%20cover%20and%20Atrain.jpg"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Survey%20cover%20and%20Atrain.jpg",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg"
   ],
-  "updated": "2026-12-28T20:17:51.482775"
+  "updated": "2026-12-28T23:08:50.390105"
 }
