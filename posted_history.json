@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa invites media, public to join voyager 1 one",
     "water surges into navajo reservoir",
     "isaacman lays out sls path to the 2030s",
     "horizon microtechnologies targets constellation-scale production as esa phi-lab selection strengthens industrialisation ",
@@ -149,10 +148,10 @@
     "nasa, artemis accords partners build momentum for lunar exploration",
     "webb telescope brings hidden stars to light",
     "upcoming launch: h3-30 | igs optical time diversification 1",
-    "launch preview: vega c, falcon 9 close out 2026 and open 2027"
+    "launch preview: vega c, falcon 9 close out 2026 and open 2027",
+    "dramatic, colorful scene in orion a"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/crs-28_dragon_d_image_20230530191602.jpeg",
     "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/11/09/png/epic_1b_20261109005515.png",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/steinau.jpeg?fit=1024%2C576&ssl=1",
@@ -301,7 +300,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg",
-    "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-3.jpg"
+    "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-3.jpg",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
   ],
-  "updated": "2026-12-29T17:31:36.667022"
+  "updated": "2026-12-29T20:35:06.587174"
 }
