@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa scientists show how gravitational waves can reveal new worlds",
     "dlr to purchase 80 red kite sounding rocket motors",
     "nasa invites media, public to join voyager 1 one",
     "water surges into navajo reservoir",
@@ -149,10 +148,10 @@
     "apod: 2026 december 28 – moon corona, halo, and arcs over manitoba",
     "from acquisition to applications: how the csda program evaluates commercial satellite data",
     "nasa, artemis accords partners build momentum for lunar exploration",
-    "webb telescope brings hidden stars to light"
+    "webb telescope brings hidden stars to light",
+    "upcoming launch: h3-30 | igs optical time diversification 1"
   ],
   "images": [
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-11-03-33-24-435.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/horizon-microtechnologies.png?fit=1021%2C1024&ssl=1",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/crs-28_dragon_d_image_20230530191602.jpeg",
     "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
@@ -301,7 +300,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Survey%20cover%20and%20Atrain.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg"
   ],
-  "updated": "2026-12-29T00:35:44.149591"
+  "updated": "2026-12-29T10:19:08.899129"
 }
