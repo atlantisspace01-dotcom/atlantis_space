@@ -1,6 +1,5 @@
 {
   "titles": [
-    "esa astronaut reserve celebrates completion of training",
     "through nasa’s lens: capturing space shuttle endeavour’s move to la",
     "uarx space marks a milestone for spain’s space industry with the maiden flight of ossie-d, featuring a complete power su",
     "what role does industry play in europe’s space sovereignty push?",
@@ -149,10 +148,10 @@
     "2026 nasa engineering & safety center honor awards",
     "czech satellite turns to vega c after planned falcon 9 flight falls through",
     "what’s up: january 2027 skywatching tips from nasa",
-    "italian regulator resumes review of iceye’s €2 billion avio takeover bid"
+    "italian regulator resumes review of iceye’s €2 billion avio takeover bid",
+    "nasa applauds president trump signing bipartisan 2026 authorization act"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/11/Senate-CJS-table-230x300.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/11/11/png/epic_1b_20261111001752.png",
     "https://www.nasa.gov/wp-content/uploads/2026/11/at2016blu.jpg",
@@ -301,7 +300,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireb",
-    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Resumes-Review-of-ICEYEs-2-Billion-Euro-Avi"
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Resumes-Review-of-ICEYEs-2-Billion-Euro-Avi",
+    "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
   ],
-  "updated": "2027-01-01T10:32:07.385704"
+  "updated": "2027-01-01T14:15:02.981439"
 }
