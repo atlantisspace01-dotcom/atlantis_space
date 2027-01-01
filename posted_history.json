@@ -1,6 +1,5 @@
 {
   "titles": [
-    "how esa astronauts return from space",
     "esa astronaut reserve celebrates completion of training",
     "through nasa’s lens: capturing space shuttle endeavour’s move to la",
     "uarx space marks a milestone for spain’s space industry with the maiden flight of ossie-d, featuring a complete power su",
@@ -149,10 +148,10 @@
     "nasa’s artemis iii short stack tanking test countdown explained",
     "2026 nasa engineering & safety center honor awards",
     "czech satellite turns to vega c after planned falcon 9 flight falls through",
-    "what’s up: january 2027 skywatching tips from nasa"
+    "what’s up: january 2027 skywatching tips from nasa",
+    "italian regulator resumes review of iceye’s €2 billion avio takeover bid"
   ],
   "images": [
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/11/10/png/epic_1b_20261110003633.png",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1b_image_20230802085331.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/11/Senate-CJS-table-230x300.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/11/11/png/epic_1b_20261111001752.png",
@@ -301,7 +300,8 @@
     "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireb"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireb",
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Resumes-Review-of-ICEYEs-2-Billion-Euro-Avi"
   ],
-  "updated": "2026-12-31T20:22:02.864155"
+  "updated": "2027-01-01T10:32:07.385704"
 }
